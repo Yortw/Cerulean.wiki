@@ -7,7 +7,7 @@ Asynchronously deletes a blob from a container.
 var account = CloudStorageAccount.Parse("UseDevelopmentStorage=true");
 var blobClient = account.CreateCloudBlobClient();
 
-// Use the extension method to insert an entity
+// Use the extension method to delete a blob
 await container.DeleteBlobAsync("testcontainer", "testblobname");
 ```
  
