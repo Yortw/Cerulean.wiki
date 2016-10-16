@@ -1,7 +1,7 @@
 # Summary
 Performs a table storage merge operation using the provided entity. 
 
-This method requires an etag be provided on the specified entity. If the etag of the provided entity is null or empty string it is changed to * before the table operations take place. This ensures that in a replace, the replace occurs regardless of etag currently in storage (i.e a 409 conflict exception will NOT be thrown if the entity exists, regardless of it's etag).
+This method requires an etag be provided on the specified entity. If the etag of the provided entity is null or empty string it is changed to * before the table operations take place. This ensures the merge occurs regardless of the etag currently in storage (i.e a 409 conflict exception will NOT be thrown if the entity exists, regardless of it's etag).
 
 # Sample
 
