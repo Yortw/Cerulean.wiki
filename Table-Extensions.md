@@ -1,11 +1,11 @@
 # CloudTable Extension Methods
 
-* [[InsertEntity<T>]] 
-* [[InsertEntityAsync<T>]]
-* [[InsertOrMergeEntity<T>]]
-* [[InsertOrMergeEntityAsync<T>]]
-* [[InsertOrReplaceEntity<T>]]
-* [[InsertOrReplaceEntityAsync<T>]]
+* [[InsertEntity T]] 
+* [[InsertEntityAsync T ]]
+* [[InsertOrMergeEntity T ]]
+* [[InsertOrMergeEntityAsync T ]]
+* [[InsertOrReplaceEntity T ]]
+* [[InsertOrReplaceEntityAsync T ]]
 * [[MergeEntity<T>]]
 * [[MergeEntityAsync<T>]]
 * [[ReplaceEntity<T>]]
