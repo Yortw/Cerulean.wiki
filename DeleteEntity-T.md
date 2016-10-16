@@ -11,6 +11,6 @@ var tableClient = account.CreateCloudTableClient();
 // Get a table reference
 var table = tableClient.GetTableReference("TestEntities");
 
-// Use the extension method to insert an entity
+// Use the extension method to delete an entity
 table.DeleteEntity(entity);
 ```
