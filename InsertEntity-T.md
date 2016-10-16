@@ -1,5 +1,5 @@
 # Summary
-Performs a table storage insert operation using the provided entity. If the target table does not exist, it is created. The table creation only occurs if the insert fails due to the table not existing, which optmises perf and cost for the more common case where the table does exist.
+Performs a table storage insert operation using the provided entity. If the target table does not exist, it is created. The table creation only occurs if the insert fails due to the table not existing, which optimises perf and cost for the more common case where the table does exist.
 
 Does not echo the inserted content for maximum performance.
 
