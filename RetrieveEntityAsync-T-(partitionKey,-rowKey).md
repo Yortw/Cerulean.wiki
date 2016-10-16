@@ -1,5 +1,5 @@
 # Summary
-Retrieves an entity from table storage using the partition and row keys specified. If the entity is not found, null is returned instead of throwing an exception.
+Retrieves an entity from table storage asynchronously, using the partition and row keys specified. If the entity is not found, null is returned instead of throwing an exception.
 
 # Sample
 
@@ -12,5 +12,5 @@ var tableClient = account.CreateCloudTableClient();
 var table = tableClient.GetTableReference("TestEntities");
 
 // Use the extension method to retrieve an entity
-var entity = table.RetrieveEntity("testpartitionkey", "testrowkey");
+var entity = await table.RetrieveEntity("testpartitionkey", "testrowkey");
 ```
