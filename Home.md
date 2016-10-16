@@ -8,8 +8,8 @@ Welcome to the Cerulean wiki!
 * [[Table Extensions]]
 
 ## Blob Storage
-* DeleteBlobAsync
-* DeleteBlobIfExistsAsync
-* UploadBlockBlobFromStreamAsync
-* DefaultRetryPolicy
+* [[DeleteBlobAsync]]
+* [[DeleteBlobIfExistsAsync]]
+* [[UploadBlockBlobFromStreamAsync]]
+* [[DefaultRetryPolicy]]
 
