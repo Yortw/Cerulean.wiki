@@ -10,7 +10,8 @@ Welcome to the Cerulean wiki!
 ## Blob Storage
 * [[DeleteBlobAsync container, blobname]]
 * [[DeleteBlobAsync blobClient, containerName, blobName]]
-* [[DeleteBlobIfExistsAsync]]
+* [[DeleteBlobIfExistsAsync blobClient, containerName, blobName]]
+* [[DeleteBlobIfExistsAsync blobContainer, blobName]]
 * [[UploadBlockBlobFromStreamAsync]]
 * [[DefaultRetryPolicy]]
 
