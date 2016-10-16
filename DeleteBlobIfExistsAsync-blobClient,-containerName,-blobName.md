@@ -7,6 +7,6 @@ Asynchronously deletes a blob if it exists, if it does not exist returns without
 var account = CloudStorageAccount.Parse("UseDevelopmentStorage=true");
 var blobClient = account.CreateCloudBlobClient();
 
-// Use the extension method to insert an entity
+// Use the extension method to delete a blob
 await blobClient.DeleteBlobAsync("testcontainer", "testblobname");
 ```
