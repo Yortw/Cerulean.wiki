@@ -7,4 +7,9 @@ Welcome to the Cerulean wiki!
 * [[PrimitiveSerializingTableEntity]]
 * [[Table Extensions]]
 
+## Blob Storage
+* DeleteBlobAsync
+* DeleteBlobIfExistsAsync
+* UploadBlockBlobFromStreamAsync
+* DefaultRetryPolicy
 
