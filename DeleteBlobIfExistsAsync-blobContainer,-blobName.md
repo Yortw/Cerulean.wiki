@@ -8,7 +8,7 @@ var account = CloudStorageAccount.Parse("UseDevelopmentStorage=true");
 var blobClient = account.CreateCloudBlobClient();
 var blobContainer = blobClient.GetContainerReference("testcontainer");
 
-// Use the extension method to insert an entity
+// Use the extension method to delete a blob
 await blobContainer.DeleteBlobAsync("testblobname");
 ```
 
