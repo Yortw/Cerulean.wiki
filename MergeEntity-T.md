@@ -13,6 +13,6 @@ var tableClient = account.CreateCloudTableClient();
 // Get a table reference
 var table = tableClient.GetTableReference("TestEntities");
 
-// Use the extension method to insert an entity
+// Use the extension method to update an entity
 table.MergeEntity(entity);
 ```
